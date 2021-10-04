@@ -99,7 +99,11 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
 - ## 4.1 Class Diagram
 
+![](https://blogger.googleusercontent.com/img/a/AVvXsEgtFIHDOCeTKd97BHjRF-msfuig3nheTq0JvRMO3s6Kck6gnWNDq2pXjanXnEzlMHdvOMt7xZQ78sVqnPwbNRUSHZvuANZOFhndjTO3Un-C8qg2W_4hXIoONqJ163iuJuDR_859eFVz_4vsRFAzvyidzy1gJ4DOaRrXEBwDYNkSGlqa4ws_SEEqHtZjbQ=s1488)
+
 - ## 4.2 Activity Diagram
+
+![](https://blogger.googleusercontent.com/img/a/AVvXsEiOWWq8fZ3ICewLN7TP_X6s2VVgoSQ7xLwnnu3kOXQwu76AGaskqLda6FoE0rqnL3de63-rIIetnfURk5usM47tIjnA_uHCBpnny0UsVOlED8xps81iVLiBlbnEa6-nr7L5VFD1j_tMqxzYfZsqhM3YUQS5oNd62USrt19Q3NKeCTVKm8ljfofeZFMneA=s1963)
 
 # 5. Administrative Data
 
