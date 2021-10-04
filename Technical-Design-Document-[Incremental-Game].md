@@ -109,9 +109,34 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
 - ## 5.1 Server
 
+  |Item       |Value|Note|
+  |-----------|-----|----|
+  |Host IP    |     |    |
+  |Domain name|     |    |
+  |Username   |     |    |
+  |Password   |     |    |
+
 - ## 5.2 Database
 
+  |Item           |Value|Note|
+  |---------------|-----|----|
+  |Host IP        |     |    |
+  |Domain name    |     |    |
+  |Server username|     |    |
+  |Server password|     |    |
+  |DB username    |     |    |
+  |DB password    |     |    |
+
 - ## 5.3 Other
+
+  |Item                   |Value                                    |Note               |
+  |-----------------------|-----------------------------------------|-------------------|
+  |Google firebase account|muhammad_yashlan_iskandar@teknokrat.ac.id|email akun firebase|
+  |Google store account   |                                         |                   |
+  |Apple developer id     |                                         |                   |
+  |Username               |                                         |                   |
+  |Password               |                                         |                   |
+  |DB Username            |                                         |                   |
 
 # 6. Reusable Codes
 
