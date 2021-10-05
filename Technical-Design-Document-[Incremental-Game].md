@@ -1,8 +1,10 @@
 # Content version history
 
-|    Time    | Ver | Author  |     Changes    |
-|------------|-----|---------|----------------|
-| 04/10/2021 | 0.1 | yashlan |Initial Document|
+|    Time    | Ver | Author  |     Changes                                       |
+|------------|-----|---------|---------------------------------------------------|
+| 19/09/2021 | 0.0 | yashlan |Initial Document                                   |
+| 04/10/2021 | 0.1 | yashlan |Add feature cloud and local for saving or load data|
+
 
 # 1. Introduction
 
@@ -34,9 +36,10 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
 - ## 2.2 Tools Used
 
-  | Users |          Tool           |           Use             |
+  | Users |          Tool           |            Use            |
   |-------|-------------------------|---------------------------|
   | Prog  |        Java SDK         | jdk_v1.8.0 and jre_v1.8.0 |
+  | Prog  |      Firebase SDK       |           8.3.0           |
   | Prog  |        Unity 3D         |         2018.3.3f1        |
   | Prog  | Visual Studio Community |         2017/2019         |
 
@@ -46,11 +49,11 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
 - ## 2.4 File Format
 
-  |     Type     |  Format |        Description        |
-  |--------------|---------|---------------------------|
-  | Asset        | .png    | image used in game        |
-  | Code Script  | .cs     | Game Script               |
-  | Data         | .json   | For save or transfer data |
+  |     Type     |  Format      |           Note            |
+  |--------------|--------------|---------------------------|
+  | Asset        | .png         | image used in game        |
+  | Code Script  | .cs          | Game Script               |
+  | Data         | .json        | For save or transfer data |
 
 - ## 2.5 Technical Code
 
@@ -134,20 +137,29 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
   - ### 3.6.2 Selected Implementation
 
+    Implementasi yang dipakai yaitu Implementasi 1, karena hanya ada 1 solusi untuk saat ini.
 
 - ## 3.7 Save and load data from cloud storage
 
-  Menyimpan dan memuat dari penyimpanan lokal memakai internet.
+  Menyimpan dan memuat dari penyimpanan cloud firebase storage.
 
-  - ### 3.7.1 Solution 1
+  - ### 3.7.1 Implementation 1 - Firebase Storage
+
+    Pada method Save() di UserDataManager kita tambahkan parameter boolean jika true maka upload ke firebase storage. Dan untuk meloadnya kita perlu membuat Coroutine dengan parameter Action.
 
   - ### 3.7.2 Selected Implementation
 
+    Implementasi yang dipakai yaitu Implementasi 1, karena hanya ada 1 solusi untuk saat ini.
+
 - ## 3.8 Firebase Analitycs
 
-  - ### 3.8.1 Solution 1
+  - ### 3.8.1 Implementation - Analytics Manager
+
+    Membuat class baru yaitu AnaliticsManager yang berfungsi untuk melihat event ataupun menu analytics lainnya di firebase console. Lalu membuat beberapa method Event pada class ini.
 
   - ### 3.8.2 Selected Implementation
+
+    Implementasi yang dipakai yaitu Implementasi 1, karena hanya ada 1 solusi untuk saat ini.
 
 # 4. Technical Design
 
@@ -183,14 +195,17 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
 - ## 5.3 Other
 
-  |Item                   |Value                                    |Note               |
-  |-----------------------|-----------------------------------------|-------------------|
-  |Google firebase account|muhammad_yashlan_iskandar@teknokrat.ac.id|email akun firebase|
-  |Google store account   |                                         |                   |
-  |Apple developer id     |                                         |                   |
-  |Username               |                                         |                   |
-  |Password               |                                         |                   |
-  |DB Username            |                                         |                   |
+  |Item                   |Value                                      |Note                  |
+  |-----------------------|-------------------------------------------|----------------------|
+  |Google firebase account|muhammad_yashlan_iskandar@teknokrat.ac.id  |email akun firebase   |
+  |Project number         |819889012764                               |nomor project firebase|
+  |Project id             |yashlan---incremental-dilo                 |id project firebase   |
+  |Project url            |gs://yashlan---incremental-dilo.appspot.com|url storage firebase  |
+  |Google store account   |                                           |                      |
+  |Apple developer id     |                                           |                      |
+  |Username               |                                           |                      |
+  |Password               |                                           |                      |
+  |DB Username            |                                           |                      |
 
 # 6. Reusable Codes
 
@@ -203,7 +218,7 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
   - ### 6.1.2 How to Use
 
-     <p>Ubahlah Class yang tadinya extends Monobehaviour, menjadi extends <code>Singleton&lt;TestClass&gt;</code>.<br>contohnya seperti ini, <code>TestClass : Singleton&lt;TestClass&gt;</code></p>
+     <p>Ubahlah Class yang tadinya extends Monobehaviour, menjadi extends <code>Singleton&lt;TestClass&gt;</code>. Contohnya seperti ini, <code>TestClass : Singleton&lt;TestClass&gt;</code></p>
      <p>Misal ada variable <code>public double Gold</code> di class TestClass. Untuk memanggil Gold variable ke class lain yaitu dengan cara mengetik <code>nama_class.Instance.public_variable</code>. contohnya seperti ini, <code>TestClass.Instance.Gold</code></p>
 
 - ## 6.2 Object Pooling Module
@@ -223,5 +238,5 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 |extends           |untuk memperluas class. extends digunakan untuk mewariskan method dan property dari kelas induknya.|             
 |implements        |untuk mengimplementasikan interface.                                                               |
 |output resource   |jumlah seluruh gold yang ada pada resources.                                                       |
-|collect percentage|persentasi angka float antara 0.0 - 1.0.                                                           |
+|collect percentage|angka float antara 0.0f - 1.0f.                                                                      |
 |delay             |penundaan waktu.                                                                                   |
