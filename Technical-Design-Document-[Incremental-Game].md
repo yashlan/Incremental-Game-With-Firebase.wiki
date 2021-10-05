@@ -17,15 +17,13 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
   Fitur-fitur yang akan diimplementasikan pada game ini sebagai berikut:
 
   - Tap Gold Collect
-  - Upgrade level resource
-  - Unlock new resource
+  - Upgrade level and unlock new resource
   - Auto collect resource
   - Unlock achievement resource
   - Floating Text Output
-  - Save data from local storage
-  - Load data from local storage
-  - Save data from cloud storage
-  - Load data from cloud storage
+  - Save and load data from local storage
+  - Save and load data from cloud storage
+  - Firebase analytics
 
 # 2. Technical Overview
 
@@ -66,83 +64,83 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
 - ## 3.1 Tap Gold Collect
 
-  - ### 3.1.1 Solution 1
+  Mendapatkan gold ketika meng-tap tap area
 
-  - ### 3.1.2 Solution 2
+  - ### 3.1.1 Implementation 1 - Add method to collect gold by tap.
 
-  - ### 3.1.3 Selected Implementation
+    Membuat sebuah method baru(bersifat public) di script GameManager yang berfungsi untuk meng-collect gold menggunakan tap. Lalu membuat sebuah gameObject Image UI sebagai child dari Canvas sebesar setengah ukuran layar(opsional), kemudian image color alpha di set ke 0, dan berikan component baru yaitu script TapArea yang berimplements IPointerDownHandler dan isi method interfacenya yaitu berupa method yang dari GameManager yang berfungsi untuk meng-collect gold menggunakan tap.
 
-- ## 3.2 Upgrade level resource
+  - ### 3.1.2 Selected Implementation
 
-  - ### 3.2.1 Solution 1
+    Implementasi yang dipakai yaitu Implementasi 1, karena hanya ada 1 solusi untuk saat ini.
 
-  - ### 3.2.2 Solution 2
+- ## 3.2 Upgrade level and unlock new resource
 
-  - ### 3.2.3 Selected Implementation
+  Ketika resource sudah di unlock, maka player dapat mengupgrade resource tersebut untuk mendapatkan koin yang lebih banyak dari sebelumnya.
 
-- ## 3.3 Unlock new resource
+  - ### 3.2.1 Implementation 1 - Add listener method to ResourceButton
 
-  - ### 3.3.1 Solution 1
+    <p>Tambahkan variable Button beri nama ResourceButton(opsional), kemudian berikan onClick listener, jika IsUnlocked maka jalankan method UpgradeLevel. Jika tidak jalankan method UnlockResource.</p>
+    <p>Pada method UpgradeLevel kita bisa mengupgrade level resource jika jumlah gold yang kita peroleh lebih dari harga untuk mengupgrade level. jika tidak memenuhi kondisi diatas maka kembalikan saja menggunakan return.</p>
+    <p>Pada method UnlockResoure kita bisa mengunlock resource jika jumlah gold yang kita peroleh lebih dari harga untuk mengunlock resource selanjutnya. jika tidak memenuhi kondisi diatas maka kembalikan saja menggunakan return.</p>
 
-  - ### 3.3.2 Solution 2
+  - ### 3.2.2 Selected Implementation
 
-  - ### 3.3.3 Selected Implementation
+    Implementasi yang dipakai yaitu Implementasi 1, karena hanya ada 1 solusi untuk saat ini.
 
-- ## 3.4 Auto collect resource
+- ## 3.3 Auto collect resource
 
-  - ### 3.4.1 Solution 1
+  Mendapatkan Gold resource secara otomatis didapatkan seiring waktu delay yang telah ditentukan, namun jumlahnya lebih sedikit dibanding mendapatkannya dengan meng-ketuk layar/tap area.
 
-  - ### 3.4.2 Solution 2
+  - ### 3.3.1 Implementation 1 - Add method to collect gold automatically
 
-  - ### 3.4.3 Selected Implementation
+    Pada GameManager buatlah method baru untuk mendapatkan gold otomatis selama waktu delay yang telah ditentukan. Penghitungan banyaknya gold otomatis yang dapat adalah <code>output resource *= collect percentage</code>. Method ini berlaku jika resource telah di unlock.
 
-- ## 3.5 Unlock achievement resource
+  - ### 3.3.2 Selected Implementation
 
-  - ### 3.5.1 Solution 1
+    Implementasi yang dipakai yaitu Implementasi 1, karena hanya ada 1 solusi untuk saat ini.
 
-  - ### 3.5.2 Solution 2
+- ## 3.4 Unlock achievement resource
 
-  - ### 3.5.3 Selected Implementation
+  Membuka pencapaian baru diberikan ketika pemain berhasil mencapai kondisi tertentu, yang akan diimplementasikan disini adalah pencapaian ketika membuka resource baru.
 
-- ## 3.6 Floating Text Output
+  - ### 3.4.1 Implementation 1 - Add Achievement Controller(include Achievement Data and Achievement Type)
+    
+    membuat class baru yaitu AchievementController dan tambahkan class AchievementData dan enum AchievementType didalamnya. Pada canvas UI buat satu gameObject baru untuk menampilkan pop up achievemet. Kemudian membuat method untuk unlock achievemet dan show achievement pop up di AchievementController.
+
+  - ### 3.4.2 Selected Implementation
+
+    Implementasi yang dipakai yaitu Implementasi 1, karena hanya ada 1 solusi untuk saat ini.
+
+- ## 3.5 Floating Text Output
+
+  Memunculkan teks output resource yang muncul ketika kita mengketuk tap area. 
+
+  - ### 3.5.1 Implementation 1 - TapText
+
+    Pertama-tama buat prefab baru untuk text output. Lalu membuat class dan tambahkan komponen baru yaitu TapText yang berfungsi untuk mengkontrol prefab dari text output. Pada GameManager kita tambahkan method untuk membuat object polling text output ini. panggil method ini ke method collect by tap.
+
+  - ### 3.5.2 Selected Implementation
+
+    Implementasi yang dipakai yaitu Implementasi 1, karena hanya ada 1 solusi untuk saat ini.
+
+- ## 3.6 Save and load data from local storage
 
   - ### 3.6.1 Solution 1
 
-  - ### 3.6.2 Solution 2
+  - ### 3.6.2 Selected Implementation
 
-  - ### 3.6.3 Selected Implementation
-
-- ## 3.7 Save data from local storage
+- ## 3.7 Save and load data from cloud storage
 
   - ### 3.7.1 Solution 1
 
-  - ### 3.7.2 Solution 2
+  - ### 3.7.2 Selected Implementation
 
-  - ### 3.7.3 Selected Implementation
-
-- ## 3.8 Load data from local storage
+- ## 3.8 Firebase Analitycs
 
   - ### 3.8.1 Solution 1
 
-  - ### 3.8.2 Solution 2
-
-  - ### 3.8.3 Selected Implementation
-
-- ## 3.9 Save data from cloud storage
-
-  - ### 3.9.1 Solution 1
-
-  - ### 3.9.2 Solution 2
-
-  - ### 3.9.3 Selected Implementation
-
-- ## 3.10 Load data from cloud storage
-
-  - ### 3.10.1 Solution 1
-
-  - ### 3.10.2 Solution 2
-
-  - ### 3.10.3 Selected Implementation
+  - ### 3.8.2 Selected Implementation
 
 # 4. Technical Design
 
@@ -199,7 +197,7 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
   - ### 6.1.2 How to Use
 
      <p>Ubahlah Class yang tadinya extends Monobehaviour, menjadi extends <code>Singleton&lt;TestClass&gt;</code>.<br>contohnya seperti ini, <code>TestClass : Singleton&lt;TestClass&gt;</code></p>
-     <p>Misal ada variable <code>public double gold</code> di class TestClass. Untuk memanggil gold variable ke class lain yaitu dengan cara mengetik nama_class.Instance.public_variable. contohnya seperti ini, <coded>TestClass.Instance.gold</code></p>
+     <p>Misal ada variable <code>public double Gold</code> di class TestClass. Untuk memanggil Gold variable ke class lain yaitu dengan cara mengetik <code>nama_class.Instance.public_variable</code>. contohnya seperti ini, <code>TestClass.Instance.Gold</code></p>
 
 - ## 6.2 Object Pooling Module
 
@@ -213,4 +211,10 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
 # 7. Other Notes
 
-
+|Keyword           |Explanation                                                                             |
+|------------------|----------------------------------------------------------------------------------------|
+|extends           |untuk memperluas class. extends digunakan untuk mewariskan method dan property dari kelas induknya.|             
+|implements        | untuk mengimplementasikan interface.|
+|output resource   | gold yang di dapat ketika kita meng-tap layar.|
+|collect percentage| persentasi angka float antara 0.0 - 1.0.|
+|delay             | penundaan waktu.|
