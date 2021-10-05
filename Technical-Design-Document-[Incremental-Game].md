@@ -140,11 +140,29 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
 # 6. Reusable Codes
 
-- ## 6.1 Modul A
+
+
+- ## 6.1 Singleton Module
 
   - ### 6.1.1 Description
 
+    <p>Singleton adalah sebuah pattern dalam pemrograman yang bertujuan agar sebuah kelas hanya dapat memiliki sebuah instance, tidak seperti pada kelas yang tidak menerapkan pattern ini dimana bisa ada banyak instance yang tercipta.</p>
+    <p>Modul ini terdiri dari sebuah class bernama <b>Singleton.cs<b></p>
+
   - ### 6.1.2 How to Use
+
+     <p>Ubahlah Class yang tadinya extends Monobehaviour, menjadi extends <code>Singleton<NamaClass></code>.<br>contohnya seperti ini, <code>TestClass : Singleton<TestClass></code></p>
+     <p>Misal ada variable <code>public double gold</code> di class TestClass. Untuk memanggil gold variable ke class lain yaitu dengan cara mengetik nama_class.Instance.public_variable. contohnya seperti ini, <coded>TestClass.Instance.gold</code></p>
+
+- ## 6.2 Object Pooling Module
+
+  - ### 6.2.1 Description
+
+    Object Pooling adalah cara untuk mengoptimalkan dan menurunkan beban yang ditempatkan pada CPU saat harus membuat/instantiate dan menghancurkan/destroy objek baru dengan cepat. Ini adalah praktik yang baik dan design pattern yang perlu diingat untuk membantu meringankan kekuatan pemrosesan CPU untuk menangani tugas yang lebih penting dan tidak dibanjiri oleh panggilan membuat/instantiate dan menghancurkan/destroy yang berulang. ObjectPool menggunakan tumpukan untuk menampung kumpulan instance objek untuk digunakan kembali dan tidak aman untuk thread.
+
+  - ### 6.2.2 How to Use
+
+    Buatlah sebuah list object yang akan kita pool. Kemudian lakukan pengecekan apakah di dalam hierarchy ada object yang kita polling atau tidak. Jika ada, maka aktifkan object tersebut dan return ke objek tersebut. Jika tidak ada, maka buat/instantiate objek dan tambahkan ke list pool.
 
 # 7. Other Notes
 
