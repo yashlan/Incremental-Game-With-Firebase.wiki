@@ -80,9 +80,9 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
   - ### 3.2.1 Implementation 1 - Add listener method to ResourceButton
 
-    <p>Tambahkan variable Button beri nama ResourceButton(opsional), kemudian berikan onClick listener, jika IsUnlocked maka jalankan method UpgradeLevel. Jika tidak jalankan method UnlockResource.</p>
-    <p>Pada method UpgradeLevel kita bisa mengupgrade level resource jika jumlah gold yang kita peroleh lebih dari harga untuk mengupgrade level. jika tidak memenuhi kondisi diatas maka kembalikan saja menggunakan return.</p>
-    <p>Pada method UnlockResoure kita bisa mengunlock resource jika jumlah gold yang kita peroleh lebih dari harga untuk mengunlock resource selanjutnya. jika tidak memenuhi kondisi diatas maka kembalikan saja menggunakan return.</p>
+    Tambahkan variable Button beri nama ResourceButton, kemudian berikan onClick listener, jika IsUnlocked maka jalankan method UpgradeLevel. Jika tidak jalankan method UnlockResource.
+    Pada method UpgradeLevel kita bisa mengupgrade level resource jika jumlah gold yang kita peroleh lebih dari harga untuk mengupgrade level. jika tidak memenuhi kondisi diatas maka kembalikan saja menggunakan return.
+    Pada method UnlockResoure kita bisa mengunlock resource jika jumlah gold yang kita peroleh lebih dari harga untuk mengunlock resource selanjutnya. jika tidak memenuhi kondisi diatas maka kembalikan saja menggunakan return.
 
   - ### 3.2.2 Selected Implementation
 
@@ -94,7 +94,7 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
   - ### 3.3.1 Implementation 1 - Add method to collect gold automatically
 
-    Pada GameManager buatlah method baru untuk mendapatkan gold otomatis selama waktu delay yang telah ditentukan. Penghitungan banyaknya gold otomatis yang dapat adalah <code>output resource *= collect percentage</code>. Method ini berlaku jika resource telah di unlock.
+    Pada GameManager buatlah method baru untuk mendapatkan gold otomatis selama waktu delay yang telah ditentukan. Penghitungan banyaknya gold otomatis yang didapat adalah <code>output resource *= collect percentage</code>. Method ini berlaku jika resource telah di unlock.
 
   - ### 3.3.2 Selected Implementation
 
@@ -126,11 +126,18 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
 - ## 3.6 Save and load data from local storage
 
-  - ### 3.6.1 Solution 1
+  Menyimpan dan memuat dari penyimpanan lokal tanpa internet.
+
+  - ### 3.6.1 Implementation 1 - PlayerPrefs and JSON
+
+    Membuat class baru yaitu UserProgessData sebagai tempat variable-variable dan UserDataManager untuk membuat method-method yang digunakan untuk menyimpan atau memuat data di memori internal. jika tidak ada data tersimpan maka kita buat data baru dengan membuat method Save() yang didalamya berisi pemarsingan data dari class UserProgressData menjadi JSON string yang kemudian disimpan ke Playerprefs. jika data tersimpan sudah ada kita buat method Load() yang didalamnya berisi pengambilan data dari playerprefs yang kemudian mengubah progress data menjadi hasil load playerprefs.
 
   - ### 3.6.2 Selected Implementation
 
+
 - ## 3.7 Save and load data from cloud storage
+
+  Menyimpan dan memuat dari penyimpanan lokal memakai internet.
 
   - ### 3.7.1 Solution 1
 
@@ -211,10 +218,10 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
 # 7. Other Notes
 
-|Keyword           |Explanation                                                                             |
-|------------------|----------------------------------------------------------------------------------------|
+|Keyword           |Explanation                                                                                        |
+|------------------|---------------------------------------------------------------------------------------------------|
 |extends           |untuk memperluas class. extends digunakan untuk mewariskan method dan property dari kelas induknya.|             
-|implements        | untuk mengimplementasikan interface.|
-|output resource   | gold yang di dapat ketika kita meng-tap layar.|
-|collect percentage| persentasi angka float antara 0.0 - 1.0.|
-|delay             | penundaan waktu.|
+|implements        |untuk mengimplementasikan interface.                                                               |
+|output resource   |jumlah seluruh gold yang ada pada resources.                                                       |
+|collect percentage|persentasi angka float antara 0.0 - 1.0.                                                           |
+|delay             |penundaan waktu.                                                                                   |
