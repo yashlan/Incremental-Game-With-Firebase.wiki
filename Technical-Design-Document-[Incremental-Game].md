@@ -3,7 +3,7 @@
 |    Time    | Ver | Author  |     Changes                                       |
 |------------|-----|---------|---------------------------------------------------|
 | 19/09/2021 | 0.0 | yashlan |Initial Document                                   |
-| 04/10/2021 | 0.1 | yashlan |Add feature cloud and local for saving or load data|
+| 04/10/2021 | 0.1 | yashlan |Add feature cloud and local for save or load data|
 
 
 # 1. Introduction
@@ -152,6 +152,8 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
     Implementasi yang dipakai yaitu Implementasi 1, karena hanya ada 1 solusi untuk saat ini.
 
 - ## 3.8 Firebase Analitycs
+
+  Fitur Analytics adalah salah satu fitur pada Firebase yang digunakan sebagai koleksi data dan reporting untuk aplikasi Android atau iOS.
 
   - ### 3.8.1 Implementation - Analytics Manager
 
