@@ -4,21 +4,6 @@
 |------------|-----|---------|----------------|
 | 04/10/2021 | 0.1 | yashlan |Initial Document|
 
-<!---
-# Table of Content
-
-- [Content version history](#Content-version-history)
-- [1. Introduction](##1.-Introduction)
-   - [1.1 Purpose & Objective](##1.1-Purpose-&-Objective)
-   - [1.2 Project Scope](##1.2-Project-Scope)
-- [2. Technical Overview](#2.-Technical-Overview) 
-   - [2.1 Target System Requirements](##2.1-Target-System-Requirements)
-   - [2.2 Tools Used](##2.2-Tools-Used)
-   - [2.3 Engines & Middleware](##2.3-Engines-&-Middleware)
-   - [2.4 File Format](##2.4-File-Format)
-   - [2.5 Technical Code](##2.5-Technical-Code)
-     - [2.5.1 Technical specification](###2.5.1-Technical-specification)--->
-
 # 1. Introduction
 
 Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ketuk, adalah game video yang gameplaynya terdiri dari pemain yang melakukan tindakan sederhana seperti mengklik layar berulang kali. Pada game ini, player akan meng-ketuk layar untuk mendapakan gold dan gold tersebut digunakan untuk mengupgrade ataupun mengunlock setiap resource yang ada untuk selalu memajukan progress-nya.
@@ -37,10 +22,10 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
   - Auto collect resource
   - Unlock achievement resource
   - Floating Text Output
-  - Save data dari local storage
-  - Load data dari local storage
-  - Save data dari cloud storage
-  - Load data dari cloud storage
+  - Save data from local storage
+  - Load data from local storage
+  - Save data from cloud storage
+  - Load data from cloud storage
 
 # 2. Technical Overview
 
@@ -79,7 +64,7 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
 # 3. Technical Feature
 
-- ## 3.1 Fitur A
+- ## 3.1 Tap Gold Collect
 
   - ### 3.1.1 Solution 1
 
@@ -87,13 +72,77 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
   - ### 3.1.3 Selected Implementation
 
-- ## 3.2 Fitur B
+- ## 3.2 Upgrade level resource
 
   - ### 3.2.1 Solution 1
 
   - ### 3.2.2 Solution 2
 
   - ### 3.2.3 Selected Implementation
+
+- ## 3.3 Unlock new resource
+
+  - ### 3.3.1 Solution 1
+
+  - ### 3.3.2 Solution 2
+
+  - ### 3.3.3 Selected Implementation
+
+- ## 3.4 Auto collect resource
+
+  - ### 3.4.1 Solution 1
+
+  - ### 3.4.2 Solution 2
+
+  - ### 3.4.3 Selected Implementation
+
+- ## 3.5 Unlock achievement resource
+
+  - ### 3.5.1 Solution 1
+
+  - ### 3.5.2 Solution 2
+
+  - ### 3.5.3 Selected Implementation
+
+- ## 3.6 Floating Text Output
+
+  - ### 3.6.1 Solution 1
+
+  - ### 3.6.2 Solution 2
+
+  - ### 3.6.3 Selected Implementation
+
+- ## 3.7 Save data from local storage
+
+  - ### 3.7.1 Solution 1
+
+  - ### 3.7.2 Solution 2
+
+  - ### 3.7.3 Selected Implementation
+
+- ## 3.8 Load data from local storage
+
+  - ### 3.8.1 Solution 1
+
+  - ### 3.8.2 Solution 2
+
+  - ### 3.8.3 Selected Implementation
+
+- ## 3.9 Save data from cloud storage
+
+  - ### 3.9.1 Solution 1
+
+  - ### 3.9.2 Solution 2
+
+  - ### 3.9.3 Selected Implementation
+
+- ## 3.10 Load data from cloud storage
+
+  - ### 3.10.1 Solution 1
+
+  - ### 3.10.2 Solution 2
+
+  - ### 3.10.3 Selected Implementation
 
 # 4. Technical Design
 
@@ -140,8 +189,6 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
 # 6. Reusable Codes
 
-
-
 - ## 6.1 Singleton Module
 
   - ### 6.1.1 Description
@@ -151,7 +198,7 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
   - ### 6.1.2 How to Use
 
-     <p>Ubahlah Class yang tadinya extends Monobehaviour, menjadi extends <code>Singleton<NamaClass></code>.<br>contohnya seperti ini, <code>TestClass : Singleton<TestClass></code></p>
+     <p>Ubahlah Class yang tadinya extends Monobehaviour, menjadi extends <code>Singleton&lt;TestClass&gt;</code>.<br>contohnya seperti ini, <code>TestClass : Singleton&lt;TestClass&gt;</code></p>
      <p>Misal ada variable <code>public double gold</code> di class TestClass. Untuk memanggil gold variable ke class lain yaitu dengan cara mengetik nama_class.Instance.public_variable. contohnya seperti ini, <coded>TestClass.Instance.gold</code></p>
 
 - ## 6.2 Object Pooling Module
