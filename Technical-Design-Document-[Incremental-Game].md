@@ -167,11 +167,11 @@ Game inkremental, juga dikenal sebagai game clicker, game mengklik, atau game ke
 
 - ## 4.1 Class Diagram
 
-![](https://blogger.googleusercontent.com/img/a/AVvXsEgtFIHDOCeTKd97BHjRF-msfuig3nheTq0JvRMO3s6Kck6gnWNDq2pXjanXnEzlMHdvOMt7xZQ78sVqnPwbNRUSHZvuANZOFhndjTO3Un-C8qg2W_4hXIoONqJ163iuJuDR_859eFVz_4vsRFAzvyidzy1gJ4DOaRrXEBwDYNkSGlqa4ws_SEEqHtZjbQ=s1488)
+![](https://blogger.googleusercontent.com/img/a/AVvXsEhtdVP6APV2KOplm_SuAfzZLcbbjDOsEeXHygSPE1wIFvjHVEofPv0wRP4DaAu9t6SOr69trcnwY7LIyaZVUCieXuIdhQEQLxV28LFGHK5elIf9f4adSssrgaHrrpqA1Q4EGH88ZQDqwpGCQJblQSKVALPUfApDIl_5hJFWHE-xCZcELNNv9_zR-X6GmQ=s1567)
 
 - ## 4.2 Activity Diagram
 
-![](https://blogger.googleusercontent.com/img/a/AVvXsEiOWWq8fZ3ICewLN7TP_X6s2VVgoSQ7xLwnnu3kOXQwu76AGaskqLda6FoE0rqnL3de63-rIIetnfURk5usM47tIjnA_uHCBpnny0UsVOlED8xps81iVLiBlbnEa6-nr7L5VFD1j_tMqxzYfZsqhM3YUQS5oNd62USrt19Q3NKeCTVKm8ljfofeZFMneA=s1963)
+![](https://blogger.googleusercontent.com/img/a/AVvXsEguNNeTILO_kB5bu70sEDhycUEw4_pCz627C8D-_rx1uw889bQQNQCxsJvs3d_dbe2zONtp1YTGl_XxJCCdr1S4-P2fw9p9NlOFOmxOc0wcnIi5V2j6SiQNJZKgyyJHQeci8c8mPW4jEqTm9JwZJCjcRqyz65LOC3Mi77N7Qh1q_Ud_-nP3Yx3lXp6DUg=s2036)
 
 # 5. Administrative Data
 
